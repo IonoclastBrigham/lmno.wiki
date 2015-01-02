@@ -6,7 +6,7 @@ This document is an introduction to the LMNO parser generator.
 
 ## Theory of Operation
 
-The main goal of LMNO is to translate a context free grammar (CFG) for a particular language into C code that implements a parser for that language. The program has two inputs:
+The main goal of LMNO is to translate a context free grammar (CFG) for a particular language into C++ or C code that implements a parser for that language. The program has two inputs:
  * The grammar specification.
  * A parser template file.
 Typically, only the grammar specification is supplied by the programmar. LMNO comes with a default parser template which works fine for most applications. But the user is free to substitute a different parser template if desired.
